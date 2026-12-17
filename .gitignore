@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.env
+.allure/
+allure-results/
+allure-report/
+allure-single/
+playwright-report/
+test-results/
+runs/
+*.log
